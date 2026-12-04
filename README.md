@@ -21,6 +21,10 @@ Desenvolvo APIs e microsserviços para produtos bancários, com foco em desempen
 | Observabilidade e entrega | Datadog, Grafana, Docker, GitHub Actions |
 | Mobile | Android nativo, Kotlin, Java, Flutter |
 
+## IA no meu fluxo de trabalho
+
+Uso o **Codex (OpenAI)** como assistente de desenvolvimento. No meu portfólio, usei a ferramenta para implementar a troca entre PT-BR e EN-US, revisar a documentação e publicar a página no GitHub Pages.
+
 ## Projetos selecionados
 
 - [**TaChegando**](https://github.com/gussouzauni/TaChegando) — Localização de ônibus em tempo real com Android, Java e Firebase.
